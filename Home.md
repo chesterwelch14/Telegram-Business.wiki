@@ -8,3 +8,5 @@ _Помощь по грамотному созданию Телеграм-кан
 
 _#сделатьканалтелеграм #запаковкателеграмканала_
 
+![](https://hvylya.net/images/2021/12/31/3YKnDSJcNcvVuqlUKP1iCutYnKrx68EKHn95jKWB.jpeg)
+
